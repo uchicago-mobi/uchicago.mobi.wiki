@@ -1,0 +1,1 @@
+[ Porting Your App to the iPhone 6, iPhone 6 Plus and iOS 8: Top 10 Tips](http://www.raywenderlich.com/89816/porting-app-iphone-6-iphone-6-plus-ios-8-top-10-tips)
